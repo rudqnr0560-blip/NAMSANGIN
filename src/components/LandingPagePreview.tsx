@@ -77,7 +77,7 @@ export default function LandingPagePreview({
     // Construct the SMS content
     const smsMessage = `[LG U+ 올인원 패키지 신청]\n부동산 상호명: ${leadForm.name}\n연락처: ${leadForm.phone}\n소재지: ${leadForm.area}`;
     const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
-    const smsUrl = `sms:010-8080-0560${isIOS ? "&" : "?"}body=${encodeURIComponent(smsMessage)}`;
+    const smsUrl = `sms:010-8080-3994${isIOS ? "&" : "?"}body=${encodeURIComponent(smsMessage)}`;
 
     // Try to open the sms link
     window.location.href = smsUrl;
